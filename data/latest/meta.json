@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-11-28T08:39:49.847Z",
+  "capturedAtUTC": "2026-11-29T02:06:15.076Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -20,9 +20,9 @@
   },
   "windguruModelo": "WG (bloque superior)",
   "radarDiag": [
-    "20261128_084000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261128_083000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261128_082000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261129_020000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261129_015000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261129_014000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -31,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-11-28T08:42:36.908Z"
+          "capturaUTC": "2026-11-29T02:08:49.685Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-11-28T08:42:45.069Z"
+          "capturaUTC": "2026-11-29T02:08:53.734Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-11-28T08:42:52.521Z"
+          "capturaUTC": "2026-11-29T02:08:58.002Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-11-28T08:43:00.175Z"
+          "capturaUTC": "2026-11-29T02:09:01.844Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -55,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "sábado 5:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:34.661Z",
+          "hora": "sábado 11:05 p.m.",
+          "capturaUTC": "2026-11-29T02:09:31.981Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "sábado 4:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:37.366Z",
+          "hora": "sábado 10:05 p.m.",
+          "capturaUTC": "2026-11-29T02:09:34.673Z",
           "como": "toque en x=54 y=696"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "sábado 5:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:40.403Z",
+          "hora": "sábado 11:05 p.m.",
+          "capturaUTC": "2026-11-29T02:09:37.338Z",
           "como": "toque en x=96 y=696"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "sábado 6:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:43.202Z",
+          "hora": "domingo 12:05 a.m.",
+          "capturaUTC": "2026-11-29T02:09:39.990Z",
           "como": "toque en x=138 y=696"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "sábado 7:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:45.933Z",
+          "hora": "domingo 1:05 a.m.",
+          "capturaUTC": "2026-11-29T02:09:42.671Z",
           "como": "toque en x=180 y=696"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "sábado 8:40 a.m.",
-          "capturaUTC": "2026-11-28T08:43:48.639Z",
+          "hora": "domingo 2:05 a.m.",
+          "capturaUTC": "2026-11-29T02:09:45.340Z",
           "como": "toque en x=221 y=696"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "sábado 9:45 a.m.",
-          "capturaUTC": "2026-11-28T08:43:51.338Z",
+          "hora": "domingo 3:10 a.m.",
+          "capturaUTC": "2026-11-29T02:09:47.988Z",
           "como": "toque en x=263 y=696"
         }
       ],
@@ -101,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 644.453125,
-        "width": 124,
+        "width": 126,
         "height": 16.09375
       }
     }
