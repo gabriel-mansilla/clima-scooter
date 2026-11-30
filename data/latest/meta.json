@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-11-30T02:20:22.502Z",
+  "capturedAtUTC": "2026-11-30T09:17:16.714Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -9,21 +9,20 @@
     "radar": false,
     "radar_windy": true,
     "radar_weathercom": true,
-    "openmeteo_chacabuco": false,
+    "openmeteo_chacabuco": true,
     "openmeteo_intermedio": true,
     "openmeteo_burzaco": true,
     "smn_avisos": false
   },
   "errors": {
     "radar": "Error: No se encontró ningún cuadro reciente del radar",
-    "openmeteo_chacabuco": "Error: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
     "smn_avisos": "Error: HTTP 404"
   },
   "windguruModelo": "WG (bloque superior)",
   "radarDiag": [
-    "20261130_022000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261130_021000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261130_020000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261130_091000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261130_090000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261130_085000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -32,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-11-30T02:23:18.390Z"
+          "capturaUTC": "2026-11-30T09:19:51.487Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-11-30T02:23:25.417Z"
+          "capturaUTC": "2026-11-30T09:19:56.332Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-11-30T02:23:31.102Z"
+          "capturaUTC": "2026-11-30T09:20:01.132Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-11-30T02:23:40.100Z"
+          "capturaUTC": "2026-11-30T09:20:06.194Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -56,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "domingo 11:20 p.m.",
-          "capturaUTC": "2026-11-30T02:24:15.479Z",
+          "hora": "lunes 6:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:37.534Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "domingo 10:20 p.m.",
-          "capturaUTC": "2026-11-30T02:24:18.210Z",
+          "hora": "lunes 5:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:40.391Z",
           "como": "toque en x=54 y=696"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "domingo 11:20 p.m.",
-          "capturaUTC": "2026-11-30T02:24:21.090Z",
+          "hora": "lunes 6:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:43.155Z",
           "como": "toque en x=96 y=696"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "lunes 12:20 a.m.",
-          "capturaUTC": "2026-11-30T02:24:24.062Z",
+          "hora": "lunes 7:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:46.707Z",
           "como": "toque en x=138 y=696"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "lunes 1:20 a.m.",
-          "capturaUTC": "2026-11-30T02:24:26.856Z",
+          "hora": "lunes 8:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:49.709Z",
           "como": "toque en x=180 y=696"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "lunes 2:20 a.m.",
-          "capturaUTC": "2026-11-30T02:24:29.555Z",
+          "hora": "lunes 9:20 a.m.",
+          "capturaUTC": "2026-11-30T09:20:52.709Z",
           "como": "toque en x=221 y=696"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "lunes 3:25 a.m.",
-          "capturaUTC": "2026-11-30T02:24:32.346Z",
+          "hora": "lunes 10:25 a.m.",
+          "capturaUTC": "2026-11-30T09:20:55.708Z",
           "como": "toque en x=263 y=696"
         }
       ],
@@ -102,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 644.453125,
-        "width": 135,
+        "width": 110,
         "height": 16.09375
       }
     }
