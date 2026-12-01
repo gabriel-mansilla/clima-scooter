@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-11-30T09:17:16.714Z",
+  "capturedAtUTC": "2026-12-01T03:08:32.337Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -16,13 +16,13 @@
   },
   "errors": {
     "radar": "Error: No se encontró ningún cuadro reciente del radar",
-    "smn_avisos": "Error: HTTP 404"
+    "smn_avisos": "Error: HTTP 503"
   },
   "windguruModelo": "WG (bloque superior)",
   "radarDiag": [
-    "20261130_091000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261130_090000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261130_085000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261201_031000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261201_030000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261201_025000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -31,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-11-30T09:19:51.487Z"
+          "capturaUTC": "2026-12-01T03:11:11.513Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-11-30T09:19:56.332Z"
+          "capturaUTC": "2026-12-01T03:11:16.771Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-11-30T09:20:01.132Z"
+          "capturaUTC": "2026-12-01T03:11:21.631Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-11-30T09:20:06.194Z"
+          "capturaUTC": "2026-12-01T03:11:25.873Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -55,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "lunes 6:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:37.534Z",
+          "hora": "martes 12:10 a.m.",
+          "capturaUTC": "2026-12-01T03:12:00.786Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "lunes 5:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:40.391Z",
+          "hora": "lunes 11:10 p.m.",
+          "capturaUTC": "2026-12-01T03:12:03.826Z",
           "como": "toque en x=54 y=696"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "lunes 6:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:43.155Z",
+          "hora": "martes 12:10 a.m.",
+          "capturaUTC": "2026-12-01T03:12:06.856Z",
           "como": "toque en x=96 y=696"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "lunes 7:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:46.707Z",
+          "hora": "martes 1:10 a.m.",
+          "capturaUTC": "2026-12-01T03:12:09.833Z",
           "como": "toque en x=138 y=696"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "lunes 8:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:49.709Z",
+          "hora": "martes 2:10 a.m.",
+          "capturaUTC": "2026-12-01T03:12:13.274Z",
           "como": "toque en x=180 y=696"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "lunes 9:20 a.m.",
-          "capturaUTC": "2026-11-30T09:20:52.709Z",
+          "hora": "martes 3:10 a.m.",
+          "capturaUTC": "2026-12-01T03:12:16.412Z",
           "como": "toque en x=221 y=696"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "lunes 10:25 a.m.",
-          "capturaUTC": "2026-11-30T09:20:55.708Z",
+          "hora": "martes 4:15 a.m.",
+          "capturaUTC": "2026-12-01T03:12:19.450Z",
           "como": "toque en x=263 y=696"
         }
       ],
@@ -101,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 644.453125,
-        "width": 110,
+        "width": 125,
         "height": 16.09375
       }
     }
