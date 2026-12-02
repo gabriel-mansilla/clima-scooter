@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-12-01T10:23:42.038Z",
+  "capturedAtUTC": "2026-12-02T03:16:35.879Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -20,9 +20,9 @@
   },
   "windguruModelo": "WG (bloque superior)",
   "radarDiag": [
-    "20261201_102000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261201_101000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261201_100000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261202_031000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261202_030000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261202_025000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -31,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-12-01T10:26:20.996Z"
+          "capturaUTC": "2026-12-02T03:19:17.748Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-12-01T10:26:26.103Z"
+          "capturaUTC": "2026-12-02T03:19:22.466Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-12-01T10:26:31.165Z"
+          "capturaUTC": "2026-12-02T03:19:26.981Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-12-01T10:26:36.448Z"
+          "capturaUTC": "2026-12-02T03:19:31.223Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -55,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "martes 7:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:07.411Z",
+          "hora": "miércoles 12:15 a.m.",
+          "capturaUTC": "2026-12-02T03:20:05.470Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "martes 6:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:10.448Z",
+          "hora": "martes 11:15 p.m.",
+          "capturaUTC": "2026-12-02T03:20:08.433Z",
           "como": "toque en x=54 y=696"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "martes 7:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:13.462Z",
+          "hora": "miércoles 12:15 a.m.",
+          "capturaUTC": "2026-12-02T03:20:11.214Z",
           "como": "toque en x=96 y=696"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "martes 8:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:16.224Z",
+          "hora": "miércoles 1:15 a.m.",
+          "capturaUTC": "2026-12-02T03:20:14.996Z",
           "como": "toque en x=138 y=696"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "martes 9:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:18.914Z",
+          "hora": "miércoles 2:15 a.m.",
+          "capturaUTC": "2026-12-02T03:20:18.063Z",
           "como": "toque en x=180 y=696"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "martes 10:25 a.m.",
-          "capturaUTC": "2026-12-01T10:27:21.602Z",
+          "hora": "miércoles 3:15 a.m.",
+          "capturaUTC": "2026-12-02T03:20:20.911Z",
           "como": "toque en x=221 y=696"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "martes 11:30 a.m.",
-          "capturaUTC": "2026-12-01T10:27:24.332Z",
+          "hora": "miércoles 4:20 a.m.",
+          "capturaUTC": "2026-12-02T03:20:23.658Z",
           "como": "toque en x=263 y=696"
         }
       ],
@@ -101,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 644.453125,
-        "width": 121,
+        "width": 144,
         "height": 16.09375
       }
     }
