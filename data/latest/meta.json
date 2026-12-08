@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-12-07T09:16:01.587Z",
+  "capturedAtUTC": "2026-12-08T02:19:49.597Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -20,9 +20,9 @@
   },
   "windguruModelo": "pantalla completa (no se encontró el bloque WG)",
   "radarDiag": [
-    "20261207_091000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261207_090000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261207_085000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261208_022000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261208_021000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261208_020000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -31,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-12-07T09:18:42.912Z"
+          "capturaUTC": "2026-12-08T02:22:23.232Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-12-07T09:18:49.026Z"
+          "capturaUTC": "2026-12-08T02:22:27.325Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-12-07T09:18:53.889Z"
+          "capturaUTC": "2026-12-08T02:22:31.533Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-12-07T09:18:58.675Z"
+          "capturaUTC": "2026-12-08T02:22:35.281Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -55,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "lunes 6:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:28.619Z",
+          "hora": "lunes 11:20 p.m.",
+          "capturaUTC": "2026-12-08T02:23:04.493Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "lunes 5:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:31.597Z",
+          "hora": "lunes 10:20 p.m.",
+          "capturaUTC": "2026-12-08T02:23:07.153Z",
           "como": "toque en x=54 y=550"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "lunes 6:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:34.562Z",
+          "hora": "lunes 11:20 p.m.",
+          "capturaUTC": "2026-12-08T02:23:09.844Z",
           "como": "toque en x=96 y=550"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "lunes 7:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:38.517Z",
+          "hora": "martes 12:20 a.m.",
+          "capturaUTC": "2026-12-08T02:23:12.987Z",
           "como": "toque en x=138 y=550"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "lunes 8:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:41.886Z",
+          "hora": "martes 1:20 a.m.",
+          "capturaUTC": "2026-12-08T02:23:15.753Z",
           "como": "toque en x=180 y=550"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "lunes 9:15 a.m.",
-          "capturaUTC": "2026-12-07T09:19:45.229Z",
+          "hora": "martes 2:20 a.m.",
+          "capturaUTC": "2026-12-08T02:23:18.624Z",
           "como": "toque en x=221 y=550"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "lunes 10:20 a.m.",
-          "capturaUTC": "2026-12-07T09:19:49.000Z",
+          "hora": "martes 3:25 a.m.",
+          "capturaUTC": "2026-12-08T02:23:21.356Z",
           "como": "toque en x=263 y=550"
         }
       ],
@@ -101,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 498.453125,
-        "width": 106,
+        "width": 112,
         "height": 16.09375
       }
     }
