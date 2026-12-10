@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-12-10T02:48:38.347Z",
+  "capturedAtUTC": "2026-12-10T09:50:37.517Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -20,9 +20,9 @@
   },
   "windguruModelo": "pantalla completa (no se encontró el bloque WG)",
   "radarDiag": [
-    "20261210_025000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261210_024000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261210_023000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261210_095000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261210_094000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261210_093000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "radarTerceros": {
     "windy": {
@@ -31,22 +31,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-12-10T02:51:12.409Z"
+          "capturaUTC": "2026-12-10T09:53:21.893Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-12-10T02:51:16.725Z"
+          "capturaUTC": "2026-12-10T09:53:28.618Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-12-10T02:51:20.356Z"
+          "capturaUTC": "2026-12-10T09:53:36.116Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-12-10T02:51:24.440Z"
+          "capturaUTC": "2026-12-10T09:53:43.695Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -55,44 +55,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "miércoles 11:50 p.m.",
-          "capturaUTC": "2026-12-10T02:51:54.074Z",
+          "hora": "jueves 6:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:13.875Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "miércoles 10:50 p.m.",
-          "capturaUTC": "2026-12-10T02:51:56.812Z",
+          "hora": "jueves 5:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:16.922Z",
           "como": "toque en x=54 y=550"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "miércoles 11:50 p.m.",
-          "capturaUTC": "2026-12-10T02:51:59.565Z",
+          "hora": "jueves 6:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:20.122Z",
           "como": "toque en x=96 y=550"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "jueves 12:50 a.m.",
-          "capturaUTC": "2026-12-10T02:52:02.878Z",
+          "hora": "jueves 7:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:24.277Z",
           "como": "toque en x=138 y=550"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "jueves 1:50 a.m.",
-          "capturaUTC": "2026-12-10T02:52:05.729Z",
+          "hora": "jueves 8:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:27.274Z",
           "como": "toque en x=180 y=550"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "jueves 2:50 a.m.",
-          "capturaUTC": "2026-12-10T02:52:08.688Z",
+          "hora": "jueves 9:50 a.m.",
+          "capturaUTC": "2026-12-10T09:54:30.556Z",
           "como": "toque en x=221 y=550"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "jueves 3:55 a.m.",
-          "capturaUTC": "2026-12-10T02:52:11.682Z",
+          "hora": "jueves 10:55 a.m.",
+          "capturaUTC": "2026-12-10T09:54:34.124Z",
           "como": "toque en x=263 y=550"
         }
       ],
@@ -101,7 +101,7 @@
       "etiquetaBox": {
         "x": 62,
         "y": 498.453125,
-        "width": 145,
+        "width": 118,
         "height": 16.09375
       }
     }
