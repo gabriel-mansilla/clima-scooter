@@ -1,0 +1,210 @@
+{
+  "fuente": "RainViewer (mosaico de radares; en AMBA el RMA2 Ezeiza)",
+  "cuadroMasRecienteUTC": "2026-12-11T10:20:00.000Z",
+  "cuadroMasViejoUTC": "2026-12-11T09:20:00.000Z",
+  "esquema": 0,
+  "escala": "zoom 7, 1 px = 1.01 km, imagen 900x900 centrada en -34.73,-58.415",
+  "trayecto": [
+    {
+      "radioKm": 5,
+      "maxDbz": 0,
+      "mmhMax": 0,
+      "pctAreaConLluvia": 0
+    },
+    {
+      "radioKm": 25,
+      "maxDbz": 0,
+      "mmhMax": 0,
+      "pctAreaConLluvia": 0
+    },
+    {
+      "radioKm": 50,
+      "maxDbz": 0,
+      "mmhMax": 0,
+      "pctAreaConLluvia": 0
+    },
+    {
+      "radioKm": 100,
+      "maxDbz": 0,
+      "mmhMax": 0,
+      "pctAreaConLluvia": 0
+    },
+    {
+      "radioKm": 200,
+      "maxDbz": 0,
+      "mmhMax": 0,
+      "pctAreaConLluvia": 0
+    }
+  ],
+  "movimiento": "sin lluvia suficiente para medirlo",
+  "focos": [
+    {
+      "n": 1,
+      "distKm": 501,
+      "rumboDesdeTrayecto": 57,
+      "rumbo": "ENE",
+      "areaKm2": 244,
+      "maxDbz": 190,
+      "mmh": 27343635285.2,
+      "intensidad": "fuerte",
+      "radioKm": 9,
+      "px": [
+        870,
+        174
+      ]
+    },
+    {
+      "n": 2,
+      "distKm": 580,
+      "rumboDesdeTrayecto": 49,
+      "rumbo": "NE",
+      "areaKm2": 220,
+      "maxDbz": 114,
+      "mmh": 486246.2,
+      "intensidad": "fuerte",
+      "radioKm": 8,
+      "px": [
+        891,
+        70
+      ]
+    },
+    {
+      "n": 3,
+      "distKm": 519,
+      "rumboDesdeTrayecto": 54,
+      "rumbo": "NE",
+      "areaKm2": 63,
+      "maxDbz": 138,
+      "mmh": 15376456.1,
+      "intensidad": "fuerte",
+      "radioKm": 4,
+      "px": [
+        871,
+        144
+      ]
+    },
+    {
+      "n": 4,
+      "distKm": 469,
+      "rumboDesdeTrayecto": 59,
+      "rumbo": "ENE",
+      "areaKm2": 46,
+      "maxDbz": 174,
+      "mmh": 2734363528.5,
+      "intensidad": "fuerte",
+      "radioKm": 4,
+      "px": [
+        851,
+        205
+      ]
+    },
+    {
+      "n": 5,
+      "distKm": 428,
+      "rumboDesdeTrayecto": 43,
+      "rumbo": "NE",
+      "areaKm2": 36,
+      "maxDbz": 182,
+      "mmh": 8646816701,
+      "intensidad": "fuerte",
+      "radioKm": 3,
+      "px": [
+        745,
+        134
+      ]
+    },
+    {
+      "n": 6,
+      "distKm": 516,
+      "rumboDesdeTrayecto": 48,
+      "rumbo": "NE",
+      "areaKm2": 44,
+      "maxDbz": 138,
+      "mmh": 15376456.1,
+      "intensidad": "fuerte",
+      "radioKm": 4,
+      "px": [
+        838,
+        105
+      ]
+    },
+    {
+      "n": 7,
+      "distKm": 568,
+      "rumboDesdeTrayecto": 50,
+      "rumbo": "NE",
+      "areaKm2": 53,
+      "maxDbz": 104,
+      "mmh": 115307.2,
+      "intensidad": "fuerte",
+      "radioKm": 4,
+      "px": [
+        886,
+        81
+      ]
+    },
+    {
+      "n": 8,
+      "distKm": 577,
+      "rumboDesdeTrayecto": 49,
+      "rumbo": "NE",
+      "areaKm2": 28,
+      "maxDbz": 114,
+      "mmh": 486246.2,
+      "intensidad": "fuerte",
+      "radioKm": 3,
+      "px": [
+        890,
+        74
+      ]
+    },
+    {
+      "n": 9,
+      "distKm": 564,
+      "rumboDesdeTrayecto": 49,
+      "rumbo": "NE",
+      "areaKm2": 16,
+      "maxDbz": 104,
+      "mmh": 115307.2,
+      "intensidad": "fuerte",
+      "radioKm": 2,
+      "px": [
+        879,
+        80
+      ]
+    },
+    {
+      "n": 10,
+      "distKm": 520,
+      "rumboDesdeTrayecto": 49,
+      "rumbo": "NE",
+      "areaKm2": 8,
+      "maxDbz": 104,
+      "mmh": 115307.2,
+      "intensidad": "fuerte",
+      "radioKm": 2,
+      "px": [
+        845,
+        108
+      ]
+    },
+    {
+      "n": 11,
+      "distKm": 572,
+      "rumboDesdeTrayecto": 49,
+      "rumbo": "NE",
+      "areaKm2": 8,
+      "maxDbz": 101,
+      "mmh": 74878.3,
+      "intensidad": "fuerte",
+      "radioKm": 2,
+      "px": [
+        885,
+        74
+      ]
+    }
+  ],
+  "sinCoberturaPct": 82,
+  "imagen": "radar_rainviewer.png: fondo azul oscuro = con radar y seco, gris = sin cobertura, línea celeste = trayecto, anillos a 50/100/200/300 km",
+  "nota": "dBZ ≥ 20 ≈ lluvia débil, ≥ 35 moderada, ≥ 45 fuerte, ≥ 55 granizo probable. Los focos son celdas ≥ 35 dBZ."
+}
