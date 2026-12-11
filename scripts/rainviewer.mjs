@@ -72,7 +72,11 @@ async function frameField(host, framePath, scheme, palette) {
       if (a === 0) continue;
       const r = png.data[i], g = png.data[i + 1], b = png.data[i + 2];
       let dbz;
-      if (scheme === 0) dbz = r - 32; // blanco y negro: valor = dBZ + 32
+      if (scheme === 0) {
+        // blanco y negro: valor = dBZ + 32. Si llega en colores, el esquema 0 no está disponible.
+        if (Math.abs(r - g) > 8 || Math.abs(r - b) > 8) throw new Error("el esquema 0 llegó en colores");
+        dbz = r - 32;
+      }
       else {
         let best = Infinity;
         for (const [d, pr, pg, pb] of palette) {
@@ -188,6 +192,17 @@ export async function captureRainViewer(OUT, meta) {
   const mov = motion(first, last, (tLast - tFirst) / 60);
   let mask = null;
   try { mask = await coverageMask(info.host); } catch (e) { meta.rainviewerCobertura = String(e).slice(0, 120); }
+  // Sin radar sobre el trayecto, los datos no sirven: se avisa y no se inventan focos.
+  if (mask) {
+    let n = 0, sin = 0;
+    for (let p = 0; p < W * H; p++) if (distRoute(p % W, (p / W) | 0) <= 50) { n++; sin += mask[p]; }
+    if (n && sin / n > 0.5) {
+      fs.writeFileSync(path.join(OUT, "radar_rainviewer.json"), JSON.stringify({ fuente: "RainViewer", sinCoberturaEnElTrayecto: true,
+        nota: "RainViewer no tiene radar sobre Chacabuco–Burzaco: no usar estos datos." }, null, 2));
+      render(last, path.join(OUT, "radar_rainviewer.png"), mask);
+      throw new Error(`RainViewer no cubre el trayecto (${Math.round((100 * sin) / n)}% sin radar a 50 km)`);
+    }
+  }
 
   // Lluvia sobre el trayecto y alrededor (máximo dBZ y % de área con lluvia ≥ 20 dBZ).
   const rings = [5, 25, 50, 100, 200];
@@ -218,7 +233,7 @@ export async function captureRainViewer(OUT, meta) {
   });
 
   const resumen = {
-    fuente: "RainViewer (mosaico de radares; en AMBA el RMA2 Ezeiza)",
+    fuente: "RainViewer (mosaico de radares)",
     cuadroMasRecienteUTC: new Date(tLast * 1000).toISOString(),
     cuadroMasViejoUTC: new Date(tFirst * 1000).toISOString(),
     esquema: scheme,
