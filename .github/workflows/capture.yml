@@ -1,35 +1,65 @@
 name: Captura de datos del clima
 
+# GitHub atrasa los cron programados entre 30 y 150 minutos (visto en este repo: el de las 08:00 UTC
+# terminaba entre 08:42 y 10:33). Por eso hay varias corridas antes de cada actualización de Claude
+# (06:16 y 23:40 hora de Argentina): la última que termine a tiempo deja datos de menos de 1 h.
 on:
   schedule:
-    # Horas en UTC. Argentina es UTC-3: 22:55 y 05:55 hora local.
+    # Horas en UTC. Argentina es UTC-3.
+    # Noche (actualización de Claude 23:40 ART = 02:40 UTC): 20:30, 21:15, 22:00 y 22:40 ART
+    - cron: "30 23 * * *"
+    - cron: "15 0 * * *"
     - cron: "0 1 * * *"
+    - cron: "40 1 * * *"
+    # Mañana (actualización de Claude 06:16 ART = 09:16 UTC): 03:30, 04:15, 05:00, 05:30 y 06:00 ART
+    - cron: "30 6 * * *"
+    - cron: "15 7 * * *"
     - cron: "0 8 * * *"
+    - cron: "30 8 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: write
 
+# Si dos corridas se superponen, la segunda espera a que termine la primera.
+concurrency:
+  group: captura-clima
+  cancel-in-progress: false
+
 jobs:
   capture:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
       - name: Instalar Playwright
         run: |
           npm init -y >/dev/null
-          npm install playwright@1.49.1
+          npm install playwright@1.49.1 pngjs@7.0.0
           npx playwright install --with-deps chromium
       - name: Capturar datos
         run: node scripts/capture.mjs
       - name: Guardar resultados
+        # Con tantas corridas por día, cada captura reemplaza a la anterior (amend) en vez de sumar
+        # ~8 MB de imágenes al historial cada vez. El código queda en los commits de abajo, intacto.
         run: |
           git config user.name "clima-bot"
           git config user.email "clima-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Datos $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          git fetch --depth=2 origin "$GITHUB_REF_NAME"
+          git reset --soft "origin/$GITHUB_REF_NAME"
+          git add -A data
+          if git diff --cached --quiet; then exit 0; fi
+          MSG="Datos $(date -u +%Y-%m-%dT%H:%MZ)"
+          if git log -1 --format=%s | grep -q '^Datos '; then
+            git commit --amend -m "$MSG"
+            git push --force-with-lease origin "HEAD:$GITHUB_REF_NAME"
+          else
+            git commit -m "$MSG"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi

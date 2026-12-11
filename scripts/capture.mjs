@@ -1,8 +1,9 @@
-// Descarga capturas de Windguru, imágenes del radar del SMN y datos numéricos.
+// Descarga capturas de Windguru, radar (RainViewer, Windy, weather.com, intento SMN) y datos numéricos.
 // Todo se guarda en data/latest para que Claude lo lea después.
 import { chromium } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
+import { captureRainViewer } from "./rainviewer.mjs";
 
 const OUT = "data/latest";
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -95,6 +96,48 @@ try {
   meta.radarCuadrosUTC = frames; // el primero es el más reciente
   note("radar", true);
 } catch (e) { note("radar", false, e); }
+
+// 2a) SMN desde un navegador real: el pedido directo de la imagen da 403 desde GitHub.
+// Se abre la página del radar (para obtener cookies) y se piden las imágenes con ese contexto.
+// Si el bloqueo es por IP no va a funcionar, pero queda el diagnóstico en meta.smnNavegador.
+meta.smnNavegador = {};
+try {
+  const sp = await ctx.newPage();
+  const r1 = await sp.goto("https://www.smn.gob.ar/radar", { waitUntil: "domcontentloaded", timeout: 60000 }).catch((e) => ({ status: () => String(e).slice(0, 80) }));
+  meta.smnNavegador.paginaRadar = r1 && r1.status();
+  await sp.waitForTimeout(8000);
+  await sp.screenshot({ path: path.join(OUT, "smn_radar_pagina.png") }).catch(() => {});
+  const pad = (n) => String(n).padStart(2, "0");
+  const stamp = (d) => `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}_${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}00Z`;
+  const t = Math.floor(Date.now() / 600000) * 600000;
+  for (let i = 1; i <= 4 && !meta.ok.radar; i++) {
+    const d = new Date(t - i * 600000);
+    const url = `https://estaticos.smn.gob.ar/vmsr/radar/COMP_ARG_ZH_CMAX_${stamp(d)}.png`;
+    const r = await sp.request.get(url, { headers: { Referer: "https://www.smn.gob.ar/radar" } }).catch(() => null);
+    const st = r ? r.status() : "error";
+    meta.smnNavegador[stamp(d)] = st;
+    if (r && r.ok() && (r.headers()["content-type"] || "").startsWith("image/")) {
+      fs.writeFileSync(path.join(OUT, "radar_00.png"), await r.body());
+      meta.radarCuadrosUTC = [stamp(d)];
+      note("radar", true); delete meta.errors.radar;
+    }
+  }
+  const r2 = await sp.goto("https://www.smn.gob.ar/alertas", { waitUntil: "domcontentloaded", timeout: 60000 }).catch(() => null);
+  meta.smnNavegador.paginaAlertas = r2 && r2.status();
+  if (r2 && r2.ok()) {
+    await sp.waitForTimeout(8000);
+    await sp.screenshot({ path: path.join(OUT, "smn_alertas_pagina.png"), fullPage: true }).catch(() => {});
+    fs.writeFileSync(path.join(OUT, "smn_alertas_pagina.txt"), (await sp.innerText("body").catch(() => "")).slice(0, 20000));
+  }
+  await sp.close();
+} catch (e) { meta.smnNavegador.error = String(e).slice(0, 200); }
+
+// 2a') RainViewer: datos numéricos del radar (dBZ), focos, movimiento y llegada al trayecto.
+try {
+  const rv = await captureRainViewer(OUT, meta);
+  meta.radarRainViewerUTC = rv.cuadroMasRecienteUTC;
+  note("radar_rainviewer", true);
+} catch (e) { note("radar_rainviewer", false, e); }
 
 // 2b) Radar de Windy (agrega el radar de Argentina), centrado en el trayecto. El SMN bloquea a GitHub.
 // Se hacen clics en la línea de tiempo (última hora) para obtener cuadros de distintas horas;
@@ -236,5 +279,6 @@ try {
   note("smn_avisos", true);
 } catch (e) { note("smn_avisos", false, e); }
 
+meta.finishedAtUTC = new Date().toISOString();
 fs.writeFileSync(path.join(OUT, "meta.json"), JSON.stringify(meta, null, 2));
 console.log(JSON.stringify(meta, null, 2));
