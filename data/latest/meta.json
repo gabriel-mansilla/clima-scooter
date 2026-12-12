@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-12-11T10:26:26.188Z",
+  "capturedAtUTC": "2026-12-12T10:15:11.588Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -7,7 +7,7 @@
     "windguru_peru_beach": true,
     "windguru_obelisco": true,
     "radar": false,
-    "radar_rainviewer": true,
+    "radar_rainviewer": false,
     "radar_windy": true,
     "radar_weathercom": true,
     "openmeteo_chacabuco": true,
@@ -17,23 +17,24 @@
   },
   "errors": {
     "radar": "Error: No se encontró ningún cuadro reciente del radar",
+    "radar_rainviewer": "Error: RainViewer no cubre el trayecto (100% sin radar a 50 km)",
     "smn_avisos": "Error: HTTP 503"
   },
   "windguruModelo": "pantalla completa (no se encontró el bloque WG)",
   "radarDiag": [
-    "20261211_102000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261211_101000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261211_100000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20261212_101000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261212_100000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20261212_095000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "smnNavegador": {
     "paginaRadar": 403,
-    "20261211_101000Z": 403,
-    "20261211_100000Z": 403,
-    "20261211_095000Z": 403,
-    "20261211_094000Z": 403,
+    "20261212_100000Z": 403,
+    "20261212_095000Z": 403,
+    "20261212_094000Z": 403,
+    "20261212_093000Z": 403,
     "paginaAlertas": 403
   },
-  "radarRainViewerUTC": "2026-12-11T10:20:00.000Z",
+  "rainviewerNota": "esquema 0 no disponible (Error: el esquema 0 llegó en colores); se usa el 2 con la tabla de colores",
   "radarTerceros": {
     "windy": {
       "url": "https://www.windy.com/-Weather-radar-radar?radar,-34.73,-58.415,7",
@@ -41,22 +42,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-12-11T10:29:34.421Z"
+          "capturaUTC": "2026-12-12T10:18:18.307Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-12-11T10:29:39.538Z"
+          "capturaUTC": "2026-12-12T10:18:23.742Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-12-11T10:29:44.534Z"
+          "capturaUTC": "2026-12-12T10:18:28.558Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-12-11T10:29:48.936Z"
+          "capturaUTC": "2026-12-12T10:18:32.991Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -65,44 +66,44 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "viernes 7:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:19.600Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:00.985Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "viernes 6:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:22.427Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:06.413Z",
           "como": "toque en x=54 y=550"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "viernes 7:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:25.375Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:09.025Z",
           "como": "toque en x=96 y=550"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "viernes 8:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:29.114Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:14.397Z",
           "como": "toque en x=138 y=550"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "viernes 9:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:32.179Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:19.634Z",
           "como": "toque en x=180 y=550"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "viernes 10:25 a.m.",
-          "capturaUTC": "2026-12-11T10:30:35.214Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:24.911Z",
           "como": "toque en x=221 y=550"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "viernes 11:30 a.m.",
-          "capturaUTC": "2026-12-11T10:30:38.258Z",
+          "hora": "sábado 7:15 a.m.",
+          "capturaUTC": "2026-12-12T10:19:30.042Z",
           "como": "toque en x=263 y=550"
         }
       ],
@@ -111,10 +112,10 @@
       "etiquetaBox": {
         "x": 62,
         "y": 498.453125,
-        "width": 122,
+        "width": 119,
         "height": 16.09375
       }
     }
   },
-  "finishedAtUTC": "2026-12-11T10:30:39.667Z"
+  "finishedAtUTC": "2026-12-12T10:19:31.144Z"
 }
