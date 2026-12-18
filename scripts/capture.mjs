@@ -132,6 +132,42 @@ try {
   await sp.close();
 } catch (e) { meta.smnNavegador.error = String(e).slice(0, 200); }
 
+// 2a'') Radar del SMN a través de meteo.deroweb.com.ar (estación Daireaux), que lista los cuadros
+// reales del SMN (Ezeiza RMA2 y Mosaico Centro). Las imágenes siguen alojadas en estaticos.smn.gob.ar:
+// se prueba si cargan dentro de esa página o con un pedido directo. Diagnóstico en meta.smnDeroweb.
+meta.smnDeroweb = {};
+for (const [nombre, pagina] of [["ezeiza", "imagen_radar-eze.php"], ["centro", "imagen_radar-centro.php"]]) {
+  const diag = (meta.smnDeroweb[nombre] = {});
+  try {
+    const dp = await ctx.newPage();
+    const r = await dp.goto(`https://meteo.deroweb.com.ar/${pagina}`, { waitUntil: "domcontentloaded", timeout: 60000 });
+    diag.pagina = r && r.status();
+    await dp.waitForTimeout(10000);
+    const imgs = await dp.$$eval("img", (els) => els.filter((e) => e.src.includes("smn.gob.ar")).map((e) => ({ src: e.src, w: e.naturalWidth })));
+    diag.cuadros = imgs.length;
+    diag.masReciente = imgs[0] && imgs[0].src.split("/").pop();
+    diag.cargadosEnLaPagina = imgs.filter((i) => i.w > 0).length;
+    if (imgs.length) {
+      const first = await dp.$(`img[src="${imgs[0].src}"]`);
+      if (imgs[0].w > 0 && first) {
+        await first.screenshot({ path: path.join(OUT, `radar_smn_${nombre}.png`) });
+        diag.guardado = "captura del cuadro dentro de la página";
+      } else {
+        const rr = await dp.request.get(imgs[0].src, { headers: { Referer: `https://meteo.deroweb.com.ar/${pagina}` } }).catch(() => null);
+        diag.pedidoDirecto = rr ? `${rr.status()} ${rr.headers()["content-type"] || ""}` : "error";
+        if (rr && rr.ok() && (rr.headers()["content-type"] || "").startsWith("image/")) {
+          fs.writeFileSync(path.join(OUT, `radar_smn_${nombre}.png`), await rr.body());
+          diag.guardado = "pedido directo";
+        }
+      }
+      if (diag.guardado) { note(`radar_smn_${nombre}`, true); meta[`radarSmn_${nombre}`] = diag.masReciente; }
+      else note(`radar_smn_${nombre}`, false, "las imágenes del SMN no cargan desde GitHub");
+    } else note(`radar_smn_${nombre}`, false, "la página no listó cuadros del SMN");
+    await dp.screenshot({ path: path.join(OUT, `smn_deroweb_${nombre}_pagina.png`) }).catch(() => {});
+    await dp.close();
+  } catch (e) { diag.error = String(e).slice(0, 200); note(`radar_smn_${nombre}`, false, e); }
+}
+
 // 2a') RainViewer: datos numéricos del radar (dBZ), focos, movimiento y llegada al trayecto.
 try {
   const rv = await captureRainViewer(OUT, meta);
