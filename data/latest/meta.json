@@ -1,5 +1,5 @@
 {
-  "capturedAtUTC": "2026-12-28T19:51:12.170Z",
+  "capturedAtUTC": "2027-01-02T16:00:37.304Z",
   "ok": {
     "windguru_buenos_aires": true,
     "windguru_quilmes": true,
@@ -22,19 +22,18 @@
   },
   "windguruModelo": "pantalla completa (no se encontró el bloque WG)",
   "radarDiag": [
-    "20261228_195000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261228_194000Z -> HTTP 403 text/html; charset=UTF-8",
-    "20261228_193000Z -> HTTP 403 text/html; charset=UTF-8"
+    "20270102_160000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20270102_155000Z -> HTTP 403 text/html; charset=UTF-8",
+    "20270102_154000Z -> HTTP 403 text/html; charset=UTF-8"
   ],
   "smnNavegador": {
     "paginaRadar": 403,
-    "20261228_194000Z": 403,
-    "20261228_193000Z": 403,
-    "20261228_192000Z": 403,
-    "20261228_191000Z": 403,
+    "20270102_155000Z": 403,
+    "20270102_154000Z": 403,
+    "20270102_153000Z": 403,
+    "20270102_152000Z": 403,
     "paginaAlertas": 403
   },
-  "rainviewerNota": "esquema 0 no disponible (Error: el esquema 0 llegó en colores); se usa el 2 con la tabla de colores",
   "radarTerceros": {
     "windy": {
       "url": "https://www.windy.com/-Weather-radar-radar?radar,-34.73,-58.415,7",
@@ -42,22 +41,22 @@
         {
           "archivo": "radar_windy_0.png",
           "metodo": "teclado: 10 pasos atras (~-50 min)",
-          "capturaUTC": "2026-12-28T19:54:28.455Z"
+          "capturaUTC": "2027-01-02T16:03:47.143Z"
         },
         {
           "archivo": "radar_windy_1.png",
           "metodo": "teclado: +4 pasos",
-          "capturaUTC": "2026-12-28T19:54:33.434Z"
+          "capturaUTC": "2027-01-02T16:03:53.395Z"
         },
         {
           "archivo": "radar_windy_2.png",
           "metodo": "teclado: +8 pasos",
-          "capturaUTC": "2026-12-28T19:54:38.066Z"
+          "capturaUTC": "2027-01-02T16:04:00.177Z"
         },
         {
           "archivo": "radar_windy_3.png",
           "metodo": "teclado: +10 pasos",
-          "capturaUTC": "2026-12-28T19:54:42.550Z"
+          "capturaUTC": "2027-01-02T16:04:05.523Z"
         }
       ],
       "nota": "radar_windy_0..3: 0 = más antiguo (~-50 min), 3 = más reciente; cada paso son 5 min. Confirmar con la hora de la etiqueta amarilla de cada pantalla"
@@ -66,56 +65,56 @@
       "cuadros": [
         {
           "archivo": "radar_weathercom_inicial.png",
-          "hora": "lunes 4:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:12.705Z",
+          "hora": "sábado 1:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:35.284Z",
           "como": "estado inicial, con zoom alejado"
         },
         {
           "archivo": "radar_weathercom_pasado_1h.png",
-          "hora": "lunes 3:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:15.377Z",
-          "como": "toque en x=54 y=550"
+          "hora": "sábado 12:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:37.933Z",
+          "como": "toque en x=54 y=514"
         },
         {
           "archivo": "radar_weathercom_ahora.png",
-          "hora": "lunes 4:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:18.041Z",
-          "como": "toque en x=96 y=550"
+          "hora": "sábado 1:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:40.584Z",
+          "como": "toque en x=96 y=514"
         },
         {
           "archivo": "radar_weathercom_mas1h.png",
-          "hora": "lunes 5:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:20.695Z",
-          "como": "toque en x=138 y=550"
+          "hora": "sábado 2:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:43.261Z",
+          "como": "toque en x=138 y=514"
         },
         {
           "archivo": "radar_weathercom_mas2h.png",
-          "hora": "lunes 6:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:23.347Z",
-          "como": "toque en x=180 y=550"
+          "hora": "sábado 3:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:45.925Z",
+          "como": "toque en x=180 y=514"
         },
         {
           "archivo": "radar_weathercom_mas3h.png",
-          "hora": "lunes 7:50 p.m.",
-          "capturaUTC": "2026-12-28T19:55:25.994Z",
-          "como": "toque en x=221 y=550"
+          "hora": "sábado 4:00 p.m.",
+          "capturaUTC": "2027-01-02T16:04:48.606Z",
+          "como": "toque en x=221 y=514"
         },
         {
           "archivo": "radar_weathercom_mas4h.png",
-          "hora": "lunes 8:55 p.m.",
-          "capturaUTC": "2026-12-28T19:55:28.658Z",
-          "como": "toque en x=263 y=550"
+          "hora": "sábado 5:05 p.m.",
+          "capturaUTC": "2027-01-02T16:04:51.254Z",
+          "como": "toque en x=263 y=514"
         }
       ],
       "http": 200,
       "titulo": "Radar interactivo para Buenos Aires, Argentina | weather.com",
       "etiquetaBox": {
         "x": 62,
-        "y": 498.453125,
-        "width": 110,
+        "y": 462.453125,
+        "width": 121,
         "height": 16.09375
       }
     }
   },
-  "finishedAtUTC": "2026-12-28T19:55:30.121Z"
+  "finishedAtUTC": "2027-01-02T16:04:52.557Z"
 }
