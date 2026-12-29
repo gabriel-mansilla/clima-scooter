@@ -1,0 +1,62 @@
+name: Captura de la noche (espera dentro de GitHub)
+
+# Desde el 19/12/2026 GitHub atrasa las corridas programadas entre 4 y 11 horas, así que programar
+# una captura a las 22:45 no sirve. Este flujo arranca varias veces durante el día. Una corrida que
+# arranca a menos de 5 h 40 min de las 22:45 ART (01:45 UTC) espera adentro de GitHub y a esa hora
+# pide una captura normal (capture.yml). Si arranca otra más tarde, reemplaza a la que esperaba.
+# Así la actualización de Claude de las 23:00 ART encuentra datos de unos 10 minutos.
+on:
+  schedule:
+    # Horas en UTC (Argentina es UTC-3): 10:17, 12:17, 14:17, 16:17, 18:17 y 20:17 ART
+    - cron: "17 13 * * *"
+    - cron: "17 15 * * *"
+    - cron: "17 17 * * *"
+    - cron: "17 19 * * *"
+    - cron: "17 21 * * *"
+    - cron: "17 23 * * *"
+  workflow_dispatch:
+    inputs:
+      objetivo:
+        description: "Hora UTC a la que se pide la captura (HH:MM)"
+        default: "01:45"
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  calcular:
+    runs-on: ubuntu-latest
+    outputs:
+      espera: ${{ steps.c.outputs.espera }}
+    steps:
+      - id: c
+        env:
+          OBJETIVO: ${{ inputs.objetivo || '01:45' }}
+        run: |
+          ahora=$(date -u +%s)
+          obj=$(date -u -d "today $OBJETIVO" +%s)
+          # Si el objetivo de hoy pasó hace más de 35 minutos, apunta al de mañana.
+          if [ $((ahora - obj)) -gt 2100 ]; then obj=$((obj + 86400)); fi
+          espera=$((obj - ahora)); if [ $espera -lt 0 ]; then espera=0; fi
+          echo "Ahora $(date -u +%H:%M) UTC, objetivo $OBJETIVO UTC, faltan $((espera / 60)) min"
+          # Un trabajo puede durar como máximo 6 h: si falta más de 5 h 40 min, otra corrida se encarga.
+          if [ $espera -gt 20400 ]; then echo "Demasiado temprano, no espero"; espera=-1; fi
+          echo "espera=$espera" >> "$GITHUB_OUTPUT"
+
+  esperar_y_capturar:
+    needs: calcular
+    if: needs.calcular.outputs.espera != '-1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    # Si arranca otra corrida que también va a esperar, esta se cancela y queda la nueva.
+    concurrency:
+      group: espera-noche
+      cancel-in-progress: true
+    steps:
+      - name: Esperar hasta el objetivo
+        run: sleep ${{ needs.calcular.outputs.espera }}
+      - name: Pedir la captura
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run capture.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
